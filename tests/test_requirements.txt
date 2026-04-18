@@ -1,0 +1,21 @@
+# SupplyChainGuard Test Bağımlılık Dosyası
+# Bu dosya hem güvenli hem de bilinen zafiyetli paketler içerir.
+
+# ── Güvenli paketler ──────────────────────────────────────────────────────────
+requests==2.31.0
+flask==3.0.0
+click==8.1.7
+
+# ── Bilinen zafiyetli sürümler (test amacıyla) ────────────────────────────────
+# CVE-2019-11324 (requests eski sürümü - urllib3 bağımlılığı)
+pillow==9.5.0
+
+# ── Typosquat riski taşıyan paket adları ─────────────────────────────────────
+# (gerçek paket ama popüler paketle benzer isim)
+requets==2.0.0
+
+# ── Versiyonsuz paket (en son sürüm çekilir) ─────────────────────────────────
+setuptools
+
+# ── Eski / bakımsız paket ────────────────────────────────────────────────────
+urllib3==1.26.5

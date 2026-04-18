@@ -1,0 +1,56 @@
+
+  SUPPLY CHAIN GUARD – GÜVENLİK ANALİZ RAPORU
+
+  Proje      : /home/claude/supply-chain-guard/tests/test_requirements.txt
+  Tarama     : 2026-04-18
+  Süre       : 1.82s
+  Paket Sayısı: 7
+  Toplam Zafiyet: 0
+  CRITICAL:0  HIGH:0  MEDIUM:0  LOW:0
+  Genel Risk : SAFE
+
+   requests==2.31.0
+     Risk: LOW (5/100)
+     Lisans: Apache 2.0
+     Hash Doğrulandı: evet
+      Bilinen zafiyet bulunamadı
+
+   flask==3.0.0
+     Risk: SAFE (0/100)
+     Lisans: Bilinmiyor
+     Hash Doğrulandı: evet
+      Bilinen zafiyet bulunamadı
+
+   click==8.1.7
+     Risk: SAFE (0/100)
+     Lisans: BSD-3-Clause
+     Hash Doğrulandı: evet
+      Bilinen zafiyet bulunamadı
+
+   pillow==9.5.0
+     Risk: LOW (5/100)
+     Lisans: HPND
+     Hash Doğrulandı: evet
+      Bilinen zafiyet bulunamadı
+
+   requets==2.0.0
+     Risk: MEDIUM (30/100)
+     Lisans: Bilinmiyor
+     Hash Doğrulandı: hayır
+      TYPOSQUATTİNG RİSKİ → Benzer: ['requests']
+      Bilinen zafiyet bulunamadı
+
+   setuptools==82.0.1
+     Risk: SAFE (0/100)
+     Lisans: Bilinmiyor
+     Hash Doğrulandı: evt
+      Bilinen zafiyet bulunamadı
+
+   urllib3==1.26.5
+     Risk: MEDIUM (20/100)
+     Lisans: MIT
+     Hash Doğrulandı: evet
+      DEPRECATED (kullanımdan kalkmış)
+      Bilinen zafiyet bulunamadı
+
+  TARAMA TAMAMLANDI
